@@ -3,17 +3,25 @@
 *A reproducible structural MRI analysis of how scalar, regional, and raw brain-age representations differ in Alzheimer's diagnostic and cognitive utility.*
 
 <p align="center">
-  <a href="https://github.com/John-JonSteyn/AlzheimersBrainAgeRepresentationAnalysis/stargazers" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/stars/John-JonSteyn/AlzheimersBrainAgeRepresentationAnalysis?style=for-the-badge&color=9467BD" alt="GitHub stars" /></a>
-  <a href="https://github.com/John-JonSteyn/AlzheimersBrainAgeRepresentationAnalysis" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/repo-size/John-JonSteyn/AlzheimersBrainAgeRepresentationAnalysis?style=for-the-badge&color=9467BD" alt="Repository size" /></a>
-  <a href="https://github.com/John-JonSteyn/AlzheimersBrainAgeRepresentationAnalysis/commits/main" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/last-commit/John-JonSteyn/AlzheimersBrainAgeRepresentationAnalysis?style=for-the-badge&color=9467BD" alt="Last commit" /></a>
-  <a href="https://github.com/John-JonSteyn/AlzheimersBrainAgeRepresentationAnalysis/blob/main/LICENSE" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/license/John-JonSteyn/AlzheimersBrainAgeRepresentationAnalysis?style=for-the-badge&color=9467BD" alt="Licence" /></a>
+  <a href="https://doi.org/10.34190/icair.7.1.5549"><img src="https://img.shields.io/badge/DOI-10.34190%2Ficair.7.1.5549-9467BD?style=for-the-badge" alt="Paper DOI: 10.34190/icair.7.1.5549" /></a>
+  <a href="https://github.com/John-JonSteyn/AlzheimersBrainAgeRepresentationAnalysis/blob/main/LICENSE"><img src="https://img.shields.io/github/license/John-JonSteyn/AlzheimersBrainAgeRepresentationAnalysis?style=for-the-badge&amp;color=9467BD&amp;label=Code%20licence" alt="Code licence: MIT" /></a>
 </p>
+
+---
+
+## Publication
+
+Mehmood, Z., & Steyn, J. (2026). Preserving Regional Structural MRI Information in Machine-Learning Brain-Age Models Improves Diagnostic Discrimination and Cognitive Prediction in Alzheimer’s Disease. *Proceedings of the 7th International Conference on AI Research (ICAIR 2026), 7*(1), 509–517.
+
+**DOI:** [10.34190/icair.7.1.5549](https://doi.org/10.34190/icair.7.1.5549)
+
+If you use this analysis in your research, please cite the paper.
 
 ---
 
 ## Overview
 
-This repository contains the reproducible analysis for *Regional Brain-Age Gaps Improve Alzheimer's Diagnostic and Cognitive Utility* by Zeeshan Mehmood and John-Jon Steyn.
+This repository contains the reproducible analysis accompanying the [paper published in the ICAIR 2026 proceedings](https://doi.org/10.34190/icair.7.1.5549) by Zeeshan Mehmood and John-Jon Steyn.
 
 The study uses baseline 3 T T1-weighted MPRAGE scans from the Alzheimer's Disease Neuroimaging Initiative (ADNI). FastSurfer v2.4.2 supplies regional morphometric measurements, and cognitively normal (CN) participants define the reference trajectory for chronological brain ageing.
 
